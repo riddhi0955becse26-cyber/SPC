@@ -1,0 +1,19 @@
+#include <stdio.h>
+#define PI 3.14
+int collegeCode = 1099;
+int main() {
+    int age = 20;
+    float height = 5.8f;
+    char grade = 'A';
+    printf("Age: %d\n", age);
+    printf("Height: %f\n", height);
+    printf("Grade: %c\n", grade);
+    printf("PI: %f\n", PI);
+    printf("College Code: %d\n", collegeCode);
+
+    {
+        int a = 50;
+        printf("Local: %d\n", a);
+    }
+    return 0;
+}
