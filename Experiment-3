@@ -1,0 +1,11 @@
+#include <stdio.h> // Including stdio.h for printf
+#define PI 3.14 // Constant macro
+#define SQUARE(x) ((x)*(x)) // Macro with argument
+int main() {
+    float radius = 5.0;
+    float area = PI * SQUARE(radius);
+    printf("Radius = %.2f\n", radius);
+    printf("Area of circle = %.2f\n", area);
+    printf("Square of 4 = %d\n", SQUARE(4));
+    return 0;
+}
