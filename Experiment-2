@@ -1,4 +1,4 @@
-#include <stdio.h>
+#include<stdio.h>
 
 // main function - execution starts from here
 int main() {
