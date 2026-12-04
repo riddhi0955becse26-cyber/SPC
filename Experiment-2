@@ -1,0 +1,12 @@
+#include <stdio.h>
+
+// main function - execution starts from here
+int main() {
+    /* This program shows
+       basic syntax of C */
+
+    // Printing message on screen
+    printf("Hello, C!");
+
+    return 0;
+}
