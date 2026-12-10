@@ -1,0 +1,5 @@
+Aim: Create a program to check a number is Armstrong or not using for loop.
+Concept Used:
+1.	Armstrong Number: A number is called Armstrong if the sum of cubes of its digits is equal to the number itself. e.g., 153 = 1³ + 5³ + 3³ = 153.
+2.	For Loop: It is used to extract digits one by one. We use modulus % 10 to get last digit and / 10 to remove last digit.
+3.	Logic: We store the original number in temp, then find sum of cubes of digits using loop, and finally compare sum with original number.
