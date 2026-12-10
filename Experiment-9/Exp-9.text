@@ -1,0 +1,6 @@
+Aim: Write a program to evaluate each of the following equations.
+(i)	V = u + at. (ii) S = ut + 1/2 at2 (iii) T=2_a+√b+9c (iv) H=√b2+p2
+Concept Used:
+1.	Formula Evaluation: All equations are mathematical formulas, so we use arithmetic operators +, _, / to evaluate them.
+2.	Header File math.h: For square root we use sqrt() function which is available in math.h.
+3.	Operator Precedence: Multiplication and division are evaluated first, then addition. Brackets () are used for correct order.
