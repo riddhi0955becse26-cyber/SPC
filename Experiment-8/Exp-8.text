@@ -1,0 +1,6 @@
+Aim: Write a program using ternary operator to find the maximum of three numbers. Perform type casting between int, float, and char types.
+Concept Used:
+1. Ternary Operator: It is a shortcut for if-else statement. Syntax: condition ? expression1 : expression2. For three numbers, nested ternary is used: (a>b) ? (a>c ? a : c) : (b>c ? b : c).
+2. Type Casting: It means converting one data type into another.
+    Implicit Casting: Done automatically by compiler, e.g., int to float.
+   Explicit Casting: Done manually by programmer using (data_type), e.g., (int)float_value. Char to int gives ASCII value.
