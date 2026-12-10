@@ -1,0 +1,5 @@
+Aim: Create a program that calculates grades based on marks using if-else and else-if ladder. Implement a switch-case for displaying grade remarks.
+Concept Used:
+1.	else-if Ladder: It is used to check multiple conditions in sequence. Here it is used to assign grades based on marks range (e.g., >=90 is A, >=80 is B etc.).
+2.	Switch-Case: It is used to execute one block out of many based on the value of a variable. Here it is used to display a remark/message according to the calculated grade (A, B, C...).
+3.	if-else: Combines both logics - first grade is decided by ladder, then remark is decided by switch.
