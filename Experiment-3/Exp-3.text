@@ -1,0 +1,6 @@
+Aim: Write a program using macros and preprocessor directives. Use #define to create constants and include stdio.h. Demonstrate the effect of comments in your code.
+Concept Used:
+Preprocessor Directives - Directives like #include and #define are processed by the preprocessor before compilation.
+1.	#include <stdio.h> : Includes standard input-output library.
+2.	#define : Used to create macros/constants. The preprocessor replaces the macro name with its value.
+3.	Comments (// and /_ _/) : These are ignored by the compiler and have no effect on program execution. They are used only for code readability.
