@@ -1,0 +1,7 @@
+Aim: Implement a program to perform arithmetic, relational, logical, assignment, increment/decrement, and bitwise operations. Display results clearly.
+Concept Used:
+1.	Arithmetic Operators: +, -, _, /, % are used for mathematical calculations.
+2.	Relational Operators: ==, !=, >, <, >=, <= are used for comparison. Result is 1 (true) or 0 (false).
+3.	Logical Operators: && (AND), || (OR), ! (NOT) are used to combine two conditions.
+4.	Assignment Operators: =, +=, -=, _=, /= are used to assign value to a variable.Increment/Decrement: ++ increases value by 1, -- decreases value by 1.
+5.	Bitwise Operators: &, |, ^, <<, >> work at binary (bit) level.
