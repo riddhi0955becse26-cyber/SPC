@@ -1,0 +1,6 @@
+Aim: Implement a program to generate the Fibonacci series.
+Concept Used:
+Fibonacci series is a series of numbers in which each term is the sum of previous two terms.The series starts with 0 and 1.
+Variables to store first, second and next term
+for loop to repeat the process up to n terms
+printf() to print the series and scanf() to take input from user
