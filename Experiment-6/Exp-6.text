@@ -1,0 +1,6 @@
+Aim: Write a program to demonstrate different data types and type modifiers. Print sizes using sizeof() and perform sample arithmetic operations.
+Concept Used:
+1.	Data Types: int, float, double, char are basic data types.
+2.	Type Modifiers: short, long, signed, unsigned are modifiers that change the size and range of basic types. e.g., short int takes less memory, long double takes more memory.
+3.	sizeof() Operator: It is used to find how many bytes a data type takes in memory. Syntax: sizeof(int).
+4.	Arithmetic Operations: +, -, *, /, % operators are used to perform calculations.
