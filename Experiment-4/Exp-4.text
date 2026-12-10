@@ -1,0 +1,4 @@
+Aim: Write a C program to take user input of name, age, and marks in three subjects. Print the details in a formatted way.
+Concept Used:
+Input/Output Functions - scanf() is used to take input from user and printf() is used to display output. 
+Data Types - char[] for name (string), int for age, float for marks. Format specifiers used are %s for string, %d for integer, %f for float.
