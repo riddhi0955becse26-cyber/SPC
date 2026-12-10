@@ -1,0 +1,4 @@
+Aim: Create a program using while loop to print the sum of first n natural numbers.
+Concept Used:
+1.	While Loop: It is an entry-controlled loop. It first checks the condition, if true then executes the body. It is used when number of iterations is not fixed.
+2.	Sum Logic: We take two variables i starting from 1 and sum = 0. In each iteration we do sum = sum + i and i++ until i <= n.
