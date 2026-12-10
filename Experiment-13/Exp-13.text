@@ -1,0 +1,7 @@
+Aim: Create a program to count the digits in a number and then print the reverse of the number also.
+Concept used:
+1.	while loop
+2.	Modulus operator % to get last digit
+3.	Division operator / to remove last digit
+4.	Counter variable to count digits
+5.	Reverse formula: rev = rev * 10 + rem
