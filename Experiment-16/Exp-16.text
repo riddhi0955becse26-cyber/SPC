@@ -1,0 +1,18 @@
+Aim:write a program to print the following patterns:
+a) *
+   **
+   ***
+   ****
+   *****
+   ******
+b)   *
+    **
+   ***
+  ****
+ *****
+******
+Concept used:
+a) Left Triangle
+Concepts Used: Nested for loop, outer loop for rows, inner loop for columns.
+b) Right Aligned Triangle
+Concepts Used: Nested for loop, outer loop for rows, first inner loop for spaces, second inner loop for stars.
