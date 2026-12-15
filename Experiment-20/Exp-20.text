@@ -1,0 +1,2 @@
+Aim: Write user-defined functions for (a) calculating factorial, (b) checking prime number, and (c) swapping two numbers.
+Concept used:User-defined functions, function calling and return statement, for loop, if-else, modulus operator %, pointers * and &, call by reference.
