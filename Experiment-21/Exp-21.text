@@ -1,0 +1,8 @@
+Aim: Experiment with auto, static, register, and extern variables.
+Concept Used:
+In this program, Storage Classes in C are used. A storage class defines where a variable is stored, how long it will remain in memory, and in which part of the program it can be accessed.
+1. Auto: In demoAuto() function, auto int a is used. It is the default storage class. Its scope is limited to that function only. As soon as the function ends, its value is destroyed. That is why even after calling the function twice, the value of a remains 10 every time.
+2. Static: In demoStatic() function, static int count is used. A static variable remembers its previous value even after the function ends. It is initialized only once. That is why on calling the function three times, the output is 1, 2, 3 instead of starting from 0 every time.
+3. Register:In main() function, register int j is used for the loop. A register variable is stored in the CPU register instead of RAM, so it can be accessed much faster. It is used for variables which are used repeatedly, like loop counters.
+4. Extern:A global variable int externVar = 100 is defined outside all functions and in demoExtern() function it is declared as extern int externVar. This tells the compiler that the variable is already defined somewhere else. It allows the same variable to be shared and modified in different functions.
+Hence, this program clearly shows the difference between all four storage classes.
