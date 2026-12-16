@@ -1,0 +1,45 @@
+#include <stdio.h>
+
+int externVar = 100;
+
+void demoAuto() {
+    auto int a = 10;
+    printf("Auto variable a = %d\n", a);
+    a++;
+    printf("After increment a = %d\n", a);
+}
+
+void demoStatic() {
+    static int count = 0;
+    count++;
+    printf("Static variable count = %d\n", count);
+}
+
+void demoExtern() {
+    extern int externVar;
+    printf("Extern variable externVar = %d\n", externVar);
+    externVar++;
+}
+
+int main() {
+    printf("--- AUTO ---\n");
+    demoAuto();
+    demoAuto();
+
+    printf("\n--- STATIC ---\n");
+    demoStatic();
+    demoStatic();
+    demoStatic();
+
+    printf("\n--- REGISTER ---\n");
+    for (register int j = 1; j <= 3; j++) {
+        printf("Register variable j = %d\n", j);
+    }
+
+    printf("\n--- EXTERN ---\n");
+    demoExtern();
+    demoExtern();
+    printf("Final externVar in main = %d\n", externVar);
+
+    return 0;
+}
