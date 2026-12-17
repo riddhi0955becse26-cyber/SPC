@@ -1,0 +1,9 @@
+Aim: Create a program to store marks of students in an array, calculate total, average, and find highest/lowest marks. Also implement a 2D array for matrix addition.
+A)
+Concept Used:1D Array: To store multiple marks of the same data type under a single name marks[]
+For Loop: To input marks and traverse each elementComparison
+Logic: Assume the first element is highest/lowest, then compare it with all other elements
+B)
+Concept Used:2D Array: To store data in rows and columns, e.g. a[3][3]
+Nested Loop: Outer loop for rows, inner loop for columns
+Addition Logic: sum[i][j] = a[i][j] + b[i][j], elements at the same position are added
