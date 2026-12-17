@@ -1,0 +1,4 @@
+Aim: Practice while an array of integers is given, find all duplicates in the array.
+Concept Used:Nested Loop: Compare every element with all elements after itFlag / Visited 
+Logic: To avoid printing the same duplicate again and again
+Condition: If arr[i] == arr[j], then it's a duplicate
